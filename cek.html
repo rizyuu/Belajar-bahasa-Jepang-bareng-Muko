@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><title>Cek data</title><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><link rel="stylesheet" href="css/gaya.css"></head>
+<body><main class="isi sempit"><h1>Cek data</h1><p>Buka halaman ini setiap selesai menambah materi. Yang merah harus diperbaiki, yang biasa hanya saran.</p><div id="hasil" class="tumpuk"><p>Memeriksa...</p></div><p><a href="index.html">Buka situs</a></p></main>
+<script>window.onerror=(m,f,l)=>{const p=document.createElement("p");p.className="awas";p.textContent="Ada salah ketik di "+String(f).split("/").pop()+" baris "+l+": "+m;document.getElementById("hasil").replaceChildren(p)}</script>
+<script src="merek.js"></script><script src="js/jepang.js"></script><script src="js/jlpt-baca.js"></script><script src="data/huruf.js"></script><script src="data/komponen.js"></script><script src="data/komponen-2.js"></script><script src="data/kanji.js"></script><script src="data/kanji-n4.js"></script><script src="data/kanji-n3.js"></script><script src="data/kanji-n2.js"></script><script src="data/kosakata.js"></script><script src="data/kosakata-n5.js"></script>
+<script src="data/pola-n5.js"></script><script src="data/kalimat-n5.js"></script>
+<script src="data/kosakata-n4.js"></script>
+<script src="data/pola-n4.js"></script>
+<script src="data/kalimat-n4.js"></script>
+<script src="data/kosakata-n3.js"></script>
+<script src="data/pola-n3.js"></script>
+<script src="data/kalimat-n3.js"></script>
+<script src="data/kosakata-n2.js"></script>
+<script src="data/pola-n2.js"></script>
+<script src="data/kalimat-n2.js"></script><script src="data/percakapan.js"></script>
+<script src="data/jlpt-n5.js"></script>
+<script src="data/jlpt-n4.js"></script>
+<script src="data/jlpt-n3.js"></script>
+<script src="data/jlpt-n2.js"></script><script src="js/cek.js"></script>
+<script>SAMBUNGKAN();const o=CEK_DATA(),h=document.getElementById("hasil");h.replaceChildren();const p=document.createElement("h2");const n=o.filter(x=>x.berat).length;p.textContent=n?n+" hal harus diperbaiki":"Semua data beres";h.append(p);const j=document.createElement("p");j.textContent=DATA.tatabahasa.length+" pola, "+DATA.kanji.length+" kanji, "+DATA.kosakata.length+" kata, "+DATA.kalimat.length+" kalimat, "+DATA.percakapan.length+" percakapan, "+DATA.jlpt.length+" paket JLPT";h.append(j);o.sort((a,b)=>b.berat-a.berat).forEach(x=>{const e=document.createElement("p");e.textContent=x.pesan;if(x.berat){e.style.color="var(--salah)";e.style.fontWeight="700"}h.append(e)})</script></body></html>
